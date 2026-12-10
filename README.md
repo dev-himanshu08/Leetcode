@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/dev-himanshu08/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0468-validate-ip-address](https://github.com/dev-himanshu08/Leetcode/tree/master/0468-validate-ip-address) |
 | [0481-magical-string](https://github.com/dev-himanshu08/Leetcode/tree/master/0481-magical-string) |
+| [0504-base-7](https://github.com/dev-himanshu08/Leetcode/tree/master/0504-base-7) |
 | [0541-reverse-string-ii](https://github.com/dev-himanshu08/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/dev-himanshu08/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/dev-himanshu08/Leetcode/tree/master/0567-permutation-in-string) |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0390-elimination-game](https://github.com/dev-himanshu08/Leetcode/tree/master/0390-elimination-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/dev-himanshu08/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/dev-himanshu08/Leetcode/tree/master/0415-add-strings) |
+| [0504-base-7](https://github.com/dev-himanshu08/Leetcode/tree/master/0504-base-7) |
 | [0679-24-game](https://github.com/dev-himanshu08/Leetcode/tree/master/0679-24-game) |
 | [0837-new-21-game](https://github.com/dev-himanshu08/Leetcode/tree/master/0837-new-21-game) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/dev-himanshu08/Leetcode/tree/master/1040-moving-stones-until-consecutive-ii) |
