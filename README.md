@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/dev-himanshu08/Leetcode/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/dev-himanshu08/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/dev-himanshu08/Leetcode/tree/master/0409-longest-palindrome) |
+| [0412-fizz-buzz](https://github.com/dev-himanshu08/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dev-himanshu08/Leetcode/tree/master/0415-add-strings) |
 | [0433-minimum-genetic-mutation](https://github.com/dev-himanshu08/Leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [0434-number-of-segments-in-a-string](https://github.com/dev-himanshu08/Leetcode/tree/master/0434-number-of-segments-in-a-string) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0357-count-numbers-with-unique-digits](https://github.com/dev-himanshu08/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0390-elimination-game](https://github.com/dev-himanshu08/Leetcode/tree/master/0390-elimination-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/dev-himanshu08/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0412-fizz-buzz](https://github.com/dev-himanshu08/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dev-himanshu08/Leetcode/tree/master/0415-add-strings) |
 | [0504-base-7](https://github.com/dev-himanshu08/Leetcode/tree/master/0504-base-7) |
 | [0679-24-game](https://github.com/dev-himanshu08/Leetcode/tree/master/0679-24-game) |
@@ -645,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/dev-himanshu08/Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/dev-himanshu08/Leetcode/tree/master/0067-add-binary) |
+| [0412-fizz-buzz](https://github.com/dev-himanshu08/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dev-himanshu08/Leetcode/tree/master/0415-add-strings) |
 | [1929-concatenation-of-array](https://github.com/dev-himanshu08/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Floyd's Cycle Finding Algorithm
