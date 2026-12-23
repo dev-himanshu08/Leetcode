@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/dev-himanshu08/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0481-magical-string](https://github.com/dev-himanshu08/Leetcode/tree/master/0481-magical-string) |
 | [0482-license-key-formatting](https://github.com/dev-himanshu08/Leetcode/tree/master/0482-license-key-formatting) |
+| [0500-keyboard-row](https://github.com/dev-himanshu08/Leetcode/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/dev-himanshu08/Leetcode/tree/master/0504-base-7) |
 | [0516-longest-palindromic-subsequence](https://github.com/dev-himanshu08/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/dev-himanshu08/Leetcode/tree/master/0520-detect-capital) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/dev-himanshu08/Leetcode/tree/master/0475-heaters) |
 | [0491-non-decreasing-subsequences](https://github.com/dev-himanshu08/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/dev-himanshu08/Leetcode/tree/master/0494-target-sum) |
+| [0500-keyboard-row](https://github.com/dev-himanshu08/Leetcode/tree/master/0500-keyboard-row) |
 | [0526-beautiful-arrangement](https://github.com/dev-himanshu08/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0594-longest-harmonious-subsequence](https://github.com/dev-himanshu08/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/dev-himanshu08/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/dev-himanshu08/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0457-circular-array-loop](https://github.com/dev-himanshu08/Leetcode/tree/master/0457-circular-array-loop) |
 | [0491-non-decreasing-subsequences](https://github.com/dev-himanshu08/Leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [0500-keyboard-row](https://github.com/dev-himanshu08/Leetcode/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/dev-himanshu08/Leetcode/tree/master/0567-permutation-in-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/dev-himanshu08/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/dev-himanshu08/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
