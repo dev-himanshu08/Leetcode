@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/dev-himanshu08/Leetcode/tree/master/0709-to-lower-case) |
 | [0748-shortest-completing-word](https://github.com/dev-himanshu08/Leetcode/tree/master/0748-shortest-completing-word) |
 | [0756-pyramid-transition-matrix](https://github.com/dev-himanshu08/Leetcode/tree/master/0756-pyramid-transition-matrix) |
+| [0771-jewels-and-stones](https://github.com/dev-himanshu08/Leetcode/tree/master/0771-jewels-and-stones) |
 | [0784-letter-case-permutation](https://github.com/dev-himanshu08/Leetcode/tree/master/0784-letter-case-permutation) |
 | [0816-ambiguous-coordinates](https://github.com/dev-himanshu08/Leetcode/tree/master/0816-ambiguous-coordinates) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/dev-himanshu08/Leetcode/tree/master/0842-split-array-into-fibonacci-sequence) |
@@ -469,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/dev-himanshu08/Leetcode/tree/master/0645-set-mismatch) |
 | [0748-shortest-completing-word](https://github.com/dev-himanshu08/Leetcode/tree/master/0748-shortest-completing-word) |
 | [0756-pyramid-transition-matrix](https://github.com/dev-himanshu08/Leetcode/tree/master/0756-pyramid-transition-matrix) |
+| [0771-jewels-and-stones](https://github.com/dev-himanshu08/Leetcode/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/dev-himanshu08/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/dev-himanshu08/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/dev-himanshu08/Leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
